@@ -9,7 +9,7 @@ L’utilisateur peut sélectionner différents paramètres (catégorie, niveau d
 Une fois la configuration validée, un quiz personnalisé est généré et le score final est affiché à la fin.
 
 ##  Membres de l’équipe
-**Fatima ezzahraa EL ANKOUD** 
-**Zineb EL ARBAOUI** 
-**Imane EL ARRACH** 
-**Zineb ELAMRANI** 
+| **Fatima ezzahraa EL ANKOUD** 
+| **Zineb EL ARBAOUI** 
+| **Imane EL ARRACH** 
+| **Zineb ELAMRANI** 
